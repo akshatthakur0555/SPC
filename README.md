@@ -1,2 +1,2 @@
 # SPC
-My C program 
+My C programs
